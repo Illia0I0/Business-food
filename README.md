@@ -135,7 +135,7 @@
             <h2>CATEGORY RANKING</h2>
             <p>This master chart compares the average "Likelihood to Purchase" across all four product sectors. It identifies which major category holds the highest market potential.</p>
             <div class="stat-highlight">
-                Total Respondents: 108<br>
+                Total Respondents: 27<br>
                 Primary Leader: Bakery Items (4.30/5)
             </div>
         </div>
