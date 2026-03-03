@@ -7,7 +7,7 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    
+
     <style>
         :root {
             --bg: #000000;
@@ -131,8 +131,7 @@
 
     <section class="section" data-aos="fade-up">
         <div class="info-box">
-            <span class="meta">[ SYSTEM_OVERVIEW ]</span>
-            <h2>CATEGORY RANKING</h2>
+            <span class="meta">[ FOOOOD!]</span>
             <p>This master chart compares the average "Likelihood to Purchase" across all four product sectors. It identifies which major category holds the highest market potential.</p>
             <div class="stat-highlight">
                 Total Respondents: 27<br>
